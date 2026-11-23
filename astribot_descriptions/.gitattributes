@@ -1,0 +1,6 @@
+*.STL -text
+*.stl -text
+*.obj -text
+*.dae -text
+*.png -text
+*.jpg -text

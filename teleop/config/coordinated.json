@@ -1,0 +1,21 @@
+{
+  "arm_assist_start": 0.9,
+  "arm_assist_release": 0.84,
+  "base_rescue_start": 0.98,
+  "base_rescue_lag_m": 0.008,
+  "base_rescue_lag_s": 0.15,
+  "base_translation_min_m": 0.04,
+  "fast_speed_enter_m_s": 0.18,
+  "fast_speed_exit_m_s": 0.1,
+  "fast_confirm_s": 0.1,
+  "fast_min_travel_m": 0.035,
+  "fast_base_share": 0.55,
+  "fast_torso_share": 0.25,
+  "base_assist_speed_m_s": 0.14,
+  "reach_stall_gap_m": 0.016,
+  "reach_stall_confirm_s": 0.2,
+  "common_distance_threshold_m": 0.12,
+  "common_jerk_threshold_m_s3": 1.5,
+  "jerk_min_distance_m": 0.012,
+  "torso_default_q": [0.26, -0.52, 0.26]
+}

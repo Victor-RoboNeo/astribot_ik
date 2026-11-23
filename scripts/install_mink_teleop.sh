@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+python_bin="${PYTHON:-python3}"
+env_dir="${MINK_TELEOP_ENV:-${root}/.tmp/mink-teleop-venv}"
+"${python_bin}" -m venv --system-site-packages "${env_dir}"
+PYTHONNOUSERSITE=1 "${env_dir}/bin/python" -m pip install -r "${root}/teleop/requirements.txt"
+printf 'Ready: %s/bin/python %s/astribot_teleop.py --robot t1 --loop\n' "${env_dir}" "${root}"

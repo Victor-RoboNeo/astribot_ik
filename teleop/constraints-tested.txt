@@ -1,0 +1,10 @@
+# Versions from the Python 3.10 / ROS Humble validation environment.
+# The vendor SDK and ROS packages are installed separately.
+mink==1.3.0
+daqp==0.11.0
+mujoco==3.17.0
+qpsolvers==4.13.0
+numpy==1.26.4
+scipy==1.15.3
+opencv-python==4.11.0.86
+xrobotoolkit-sdk==1.1.0

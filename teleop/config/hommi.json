@@ -1,0 +1,7 @@
+{
+  "upstream_root": "../../../HoMMI",
+  "nominal_posture_cost": 0.05,
+  "base_acceleration_cost": 6.0,
+  "torso_acceleration_cost": 1.0,
+  "body_velocity_decay_rate": 3.160815469734789
+}
