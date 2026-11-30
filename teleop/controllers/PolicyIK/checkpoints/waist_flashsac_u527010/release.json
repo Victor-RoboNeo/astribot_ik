@@ -1,0 +1,32 @@
+{
+  "step": 527010,
+  "stage": 2,
+  "mode": "timed-flashsac",
+  "format": "policyik-timed-flashsac-v2",
+  "training_trajectories": 343552,
+  "wrist_only_gate_passed": true,
+  "preview_ticks": 5,
+  "policy_hz": 30,
+  "input_delay_s": 0.16666666666666666,
+  "upstream_commit": "22f3a5cddc674e88995cae18b93cd5a5cb3ddb86",
+  "sha256": {
+    "qualified.pt": "0c04c9ed5ca1288ff97718489fd1a7fe8435da76366390430ed13ab7777d9699",
+    "runtime/waist_tracker.ts": "51019f14d5fed03e6a5ab34b3ca5b4be22aa3db5e95d18153ed9b22aa229e21b"
+  },
+  "gate_evidence": [
+    "gate.json",
+    "confirmation-0001464.json"
+  ],
+  "runtime": "TorchScript export of original actor and embedded parent; tensors checked against qualified.pt",
+  "active_parts": [
+    "left_arm",
+    "right_arm",
+    "waist_joint_1",
+    "waist_joint_2"
+  ],
+  "locked_parts": [
+    "base",
+    "torso_joint_3",
+    "torso_joint_4"
+  ]
+}

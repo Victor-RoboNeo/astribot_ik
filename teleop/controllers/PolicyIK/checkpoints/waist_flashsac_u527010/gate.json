@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "stage": 2,
+  "tested_checkpoint": "qualified.pt",
+  "actor_paths": 343552,
+  "actor_updates": 527010,
+  "seed": 4026313864,
+  "paths": 343552,
+  "checks": {
+    "dynamic": true,
+    "causal_safety": true,
+    "support": true,
+    "static": true,
+    "lower": true
+  }
+}

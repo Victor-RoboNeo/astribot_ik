@@ -1,0 +1,23 @@
+{
+  "checkpoint_sha256": "0c04c9ed5ca1288ff97718489fd1a7fe8435da76366390430ed13ab7777d9699",
+  "format": "policyik-timed-flashsac-v2",
+  "stage": 2,
+  "updates": 527010,
+  "paths": 343552,
+  "torch_version": "2.10.0",
+  "upstream_commit": "22f3a5cddc674e88995cae18b93cd5a5cb3ddb86",
+  "verified_upstream_files": 27,
+  "verified_snapshot_sources": {
+    "flashsac_wrist.py": "adddf2f4bdcd46e6eb882f61f3383c3c6db755b53e73706adf6fe642e0c049d1",
+    "policy.py": "d863a1ed5df461d604f026e7b29fd075219fd1fb46b07105a065dd1305d96b78",
+    "world.py": "3b3f6fdb71bcb8a66a1a997b0a74ff884d2503fa5e45e4faeea6c00fee06b207",
+    "timed_wrist.py": "fe279581047f1d3c66b6c7b2746992f01f5ac00581ff69553f9f8247ad34c738"
+  },
+  "compared_observations": 688,
+  "export_shape_rewrite": "len(tensor) -> tensor.shape[0]; compared against unmodified equations",
+  "max_absolute_output_difference": 0.0,
+  "peak_arm_increment_rad": 0.03993875905871391,
+  "peak_waist_increment_rad": 0.0037941900081932545,
+  "exported_sha256": "51019f14d5fed03e6a5ab34b3ca5b4be22aa3db5e95d18153ed9b22aa229e21b",
+  "validation_scope": "CPU inference parity; remote simulator and teleop not yet tested"
+}

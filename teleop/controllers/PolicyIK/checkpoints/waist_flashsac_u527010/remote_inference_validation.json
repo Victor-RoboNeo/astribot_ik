@@ -1,0 +1,7 @@
+{
+  "torch_version": "2.6.0+cu124",
+  "compared_observations": 87,
+  "max_absolute_output_difference": 9.848736226558685e-08,
+  "passed": true,
+  "scope": "remote TorchScript versus original eager training equations"
+}

@@ -1,0 +1,2 @@
+# CPU inference; the shared SDK environment supplies MuJoCo, NumPy and SciPy.
+torch==2.6.0+cpu

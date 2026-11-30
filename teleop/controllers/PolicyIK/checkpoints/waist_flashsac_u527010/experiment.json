@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "robot": "astribot_t1",
+  "robot_assumed_pending_user_reply": true,
+  "num_envs": 4096,
+  "seed": 42,
+  "parts": {
+    "waist": {
+      "joint_names": [
+        "policyik_base_x",
+        "policyik_base_y",
+        "policyik_base_yaw",
+        "astribot_torso_joint_1",
+        "astribot_torso_joint_2"
+      ],
+      "ee_body": "astribot_torso_link_2",
+      "ee_pos": [
+        -0.355,
+        0,
+        0
+      ],
+      "parent_body": "world",
+      "action_scale": [
+        0.02,
+        0.02,
+        0.0625,
+        0.0625,
+        0.0625
+      ],
+      "train_xml": "assets/train_waist.xml",
+      "pool": "pools/waist.npz",
+      "home": {
+        "policyik_base_x": 0.0,
+        "policyik_base_y": 0.0,
+        "policyik_base_yaw": 0.0,
+        "astribot_torso_joint_1": 0.26,
+        "astribot_torso_joint_2": -0.52
+      },
+      "fix_base": true,
+      "kp": {
+        "policyik_base_x": 10000.0,
+        "policyik_base_y": 10000.0,
+        "policyik_base_yaw": 10000.0,
+        "astribot_torso_joint_1": 10000.0,
+        "astribot_torso_joint_2": 10000.0
+      },
+      "kv": {
+        "policyik_base_x": 1000.0,
+        "policyik_base_y": 1000.0,
+        "policyik_base_yaw": 1000.0,
+        "astribot_torso_joint_1": 1000.0,
+        "astribot_torso_joint_2": 1000.0
+      },
+      "effort_limit": {
+        "policyik_base_x": 1000.0,
+        "policyik_base_y": 1000.0,
+        "policyik_base_yaw": 1000.0,
+        "astribot_torso_joint_1": 400.0,
+        "astribot_torso_joint_2": 400.0
+      },
+      "velocity_limit": {
+        "policyik_base_x": 0.5,
+        "policyik_base_y": 0.5,
+        "policyik_base_yaw": 1.0,
+        "astribot_torso_joint_1": 1.5,
+        "astribot_torso_joint_2": 2.0
+      }
+    },
+    "chest": {
+      "joint_names": [
+        "astribot_torso_joint_3",
+        "astribot_torso_joint_4"
+      ],
+      "ee_body": "astribot_torso_link_4",
+      "ee_pos": [
+        0,
+        0,
+        0.3895
+      ],
+      "parent_body": "astribot_torso_link_2",
+      "parent_pos": [
+        -0.355,
+        0,
+        0
+      ],
+      "train_xml": "assets/train_chest.xml",
+      "pool": "pools/chest.npz",
+      "home": {
+        "astribot_torso_joint_3": 0.26,
+        "astribot_torso_joint_4": 0.0
+      },
+      "fix_base": true,
+      "action_scale": 0.0625,
+      "kp": {
+        "astribot_torso_joint_3": 10000.0,
+        "astribot_torso_joint_4": 10000.0
+      },
+      "kv": {
+        "astribot_torso_joint_3": 1000.0,
+        "astribot_torso_joint_4": 1000.0
+      },
+      "effort_limit": {
+        "astribot_torso_joint_3": 372.0,
+        "astribot_torso_joint_4": 372.0
+      },
+      "velocity_limit": {
+        "astribot_torso_joint_3": 2.0,
+        "astribot_torso_joint_4": 3.0
+      }
+    },
+    "left_arm": {
+      "joint_names": [
+        "astribot_arm_left_joint_1",
+        "astribot_arm_left_joint_2",
+        "astribot_arm_left_joint_3",
+        "astribot_arm_left_joint_4",
+        "astribot_arm_left_joint_5",
+        "astribot_arm_left_joint_6",
+        "astribot_arm_left_joint_7"
+      ],
+      "ee_body": "astribot_arm_left_link_7",
+      "ee_pos": [
+        0.0,
+        -0.15,
+        0.0
+      ],
+      "ee_quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent_body": "astribot_torso_link_4",
+      "train_xml": "assets/train_left_arm.xml",
+      "pool": "pools/left_arm.npz",
+      "home": {
+        "astribot_arm_left_joint_1": 0.133,
+        "astribot_arm_left_joint_2": -0.566,
+        "astribot_arm_left_joint_3": -1.523,
+        "astribot_arm_left_joint_4": 1.822,
+        "astribot_arm_left_joint_5": -0.556,
+        "astribot_arm_left_joint_6": -0.084,
+        "astribot_arm_left_joint_7": 0.113
+      },
+      "fix_base": true,
+      "action_scale": 0.0625,
+      "kp": {
+        "astribot_arm_left_joint_1": 100.0,
+        "astribot_arm_left_joint_2": 100.0,
+        "astribot_arm_left_joint_3": 100.0,
+        "astribot_arm_left_joint_4": 500.0,
+        "astribot_arm_left_joint_5": 500.0,
+        "astribot_arm_left_joint_6": 200.0,
+        "astribot_arm_left_joint_7": 200.0
+      },
+      "kv": {
+        "astribot_arm_left_joint_1": 10.0,
+        "astribot_arm_left_joint_2": 10.0,
+        "astribot_arm_left_joint_3": 10.0,
+        "astribot_arm_left_joint_4": 50.0,
+        "astribot_arm_left_joint_5": 50.0,
+        "astribot_arm_left_joint_6": 20.0,
+        "astribot_arm_left_joint_7": 20.0
+      },
+      "effort_limit": {
+        "astribot_arm_left_joint_1": 90.0,
+        "astribot_arm_left_joint_2": 90.0,
+        "astribot_arm_left_joint_3": 54.0,
+        "astribot_arm_left_joint_4": 90.0,
+        "astribot_arm_left_joint_5": 59.4,
+        "astribot_arm_left_joint_6": 10.0,
+        "astribot_arm_left_joint_7": 10.0
+      },
+      "velocity_limit": {
+        "astribot_arm_left_joint_1": 3.0,
+        "astribot_arm_left_joint_2": 3.0,
+        "astribot_arm_left_joint_3": 3.0,
+        "astribot_arm_left_joint_4": 5.0,
+        "astribot_arm_left_joint_5": 10.0,
+        "astribot_arm_left_joint_6": 5.0,
+        "astribot_arm_left_joint_7": 5.0
+      }
+    },
+    "right_arm": {
+      "joint_names": [
+        "astribot_arm_right_joint_1",
+        "astribot_arm_right_joint_2",
+        "astribot_arm_right_joint_3",
+        "astribot_arm_right_joint_4",
+        "astribot_arm_right_joint_5",
+        "astribot_arm_right_joint_6",
+        "astribot_arm_right_joint_7"
+      ],
+      "ee_body": "astribot_arm_right_link_7",
+      "ee_pos": [
+        0.0,
+        -0.15,
+        0.0
+      ],
+      "ee_quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent_body": "astribot_torso_link_4",
+      "train_xml": "assets/train_right_arm.xml",
+      "pool": "pools/right_arm.npz",
+      "home": {
+        "astribot_arm_right_joint_1": -0.133,
+        "astribot_arm_right_joint_2": -0.566,
+        "astribot_arm_right_joint_3": 1.523,
+        "astribot_arm_right_joint_4": 1.822,
+        "astribot_arm_right_joint_5": 0.556,
+        "astribot_arm_right_joint_6": -0.084,
+        "astribot_arm_right_joint_7": -0.113
+      },
+      "fix_base": true,
+      "action_scale": 0.0625,
+      "kp": {
+        "astribot_arm_right_joint_1": 100.0,
+        "astribot_arm_right_joint_2": 100.0,
+        "astribot_arm_right_joint_3": 100.0,
+        "astribot_arm_right_joint_4": 500.0,
+        "astribot_arm_right_joint_5": 500.0,
+        "astribot_arm_right_joint_6": 200.0,
+        "astribot_arm_right_joint_7": 200.0
+      },
+      "kv": {
+        "astribot_arm_right_joint_1": 10.0,
+        "astribot_arm_right_joint_2": 10.0,
+        "astribot_arm_right_joint_3": 10.0,
+        "astribot_arm_right_joint_4": 50.0,
+        "astribot_arm_right_joint_5": 50.0,
+        "astribot_arm_right_joint_6": 20.0,
+        "astribot_arm_right_joint_7": 20.0
+      },
+      "effort_limit": {
+        "astribot_arm_right_joint_1": 90.0,
+        "astribot_arm_right_joint_2": 90.0,
+        "astribot_arm_right_joint_3": 54.0,
+        "astribot_arm_right_joint_4": 90.0,
+        "astribot_arm_right_joint_5": 59.4,
+        "astribot_arm_right_joint_6": 10.0,
+        "astribot_arm_right_joint_7": 10.0
+      },
+      "velocity_limit": {
+        "astribot_arm_right_joint_1": 3.0,
+        "astribot_arm_right_joint_2": 3.0,
+        "astribot_arm_right_joint_3": 3.0,
+        "astribot_arm_right_joint_4": 5.0,
+        "astribot_arm_right_joint_5": 10.0,
+        "astribot_arm_right_joint_6": 5.0,
+        "astribot_arm_right_joint_7": 5.0
+      }
+    }
+  },
+  "full_model": "assets/full/scene.xml",
+  "home": {
+    "astribot_torso_joint_1": 0.26,
+    "astribot_torso_joint_2": -0.52,
+    "astribot_torso_joint_3": 0.26,
+    "astribot_torso_joint_4": 0.0,
+    "astribot_arm_left_joint_1": 0.133,
+    "astribot_arm_left_joint_2": -0.566,
+    "astribot_arm_left_joint_3": -1.523,
+    "astribot_arm_left_joint_4": 1.822,
+    "astribot_arm_left_joint_5": -0.556,
+    "astribot_arm_left_joint_6": -0.084,
+    "astribot_arm_left_joint_7": 0.113,
+    "astribot_arm_right_joint_1": -0.133,
+    "astribot_arm_right_joint_2": -0.566,
+    "astribot_arm_right_joint_3": 1.523,
+    "astribot_arm_right_joint_4": 1.822,
+    "astribot_arm_right_joint_5": 0.556,
+    "astribot_arm_right_joint_6": -0.084,
+    "astribot_arm_right_joint_7": -0.113
+  },
+  "balance": {
+    "support_margin_m": 0.07,
+    "contact_margin_m": 0.02,
+    "linearization_margin_m": 0.003,
+    "comfortable_margin_m": 0.1,
+    "base_assist_cost": 0.08,
+    "center_cost": 0.5,
+    "friction_coefficient": 0.4,
+    "minimum_normal_force_fraction": 0.2,
+    "maximum_tilt_rad": 0.0872664626,
+    "state_timeout_s": 0.2,
+    "verification_tolerance_m": 1e-06,
+    "verification_tolerance_n": 0.001
+  },
+  "training": {
+    "max_iterations": 13000,
+    "policy_hz": 30,
+    "physics_hz": 60,
+    "horizon": 24,
+    "minibatch_size": 24576,
+    "mini_epochs": 5
+  },
+  "audit": {
+    "num_envs": 4096,
+    "seed": 42,
+    "support_margin_m": 0.07,
+    "maximum_tilt_rad": 0.0872664626,
+    "transition_seconds": 1.0,
+    "settle_seconds": 2.0,
+    "scheduling": "one_active_part",
+    "require_dynamics_for_acceptance": true
+  },
+  "provenance": {
+    "wheel": "astribot_mujoco_standalone-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "d48bd973d46b3106377f57993c624091fbc2c26705fbb2ba9b1c968a7661422f",
+    "full_xml_sha256": "0b5753a9a6fc9cdacf838408cd83c3fda60ecdbc528a4ef8fb88fe2485bef7c8",
+    "training_model": "inactive joints baked at home; ideal planar base only for waist IK; not balance validation",
+    "trained": false
+  }
+}

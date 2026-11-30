@@ -1,0 +1,4 @@
+# v1.3 supports the simulator's Python 3.10 / ROS Humble environment.
+mink==1.3.0
+daqp==0.11.0
+PyYAML>=6.0

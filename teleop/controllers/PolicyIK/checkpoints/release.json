@@ -1,0 +1,12 @@
+{
+  "step": 816,
+  "stage": 3,
+  "mode": "production",
+  "training_trajectories": 208896,
+  "accepted_trajectories": 201231,
+  "wrist_only_gate_passed": true,
+  "sha256": {
+    "policy_checkpoint.pt": "155890c8224d3879bedffdb4b02dd2ceea57f77410ae2b792d8f783ba8a92aeb",
+    "chassis_chunk.pt": "5205a99305823a0cf92ce42405cfeded5e31349fe1f325049e5bd339b593dd35"
+  }
+}

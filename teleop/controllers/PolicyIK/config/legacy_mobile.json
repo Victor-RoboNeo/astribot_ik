@@ -1,0 +1,4 @@
+{
+  "checkpoint_dir": "../checkpoints",
+  "replan_interval_s": 0.2
+}

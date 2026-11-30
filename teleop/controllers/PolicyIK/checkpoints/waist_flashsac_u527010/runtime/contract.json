@@ -1,0 +1,103 @@
+{
+  "format": "policyik-timed-flashsac-v2",
+  "stage": 2,
+  "policy_hz": 30,
+  "preview_ticks": 5,
+  "preview_seconds": 0.16666666666666666,
+  "pico_90hz_buffer_intervals": 15,
+  "quaternion_order": "wxyz",
+  "pose_frame": "measured chest frame",
+  "inputs": {
+    "q": [
+      2,
+      7
+    ],
+    "v": [
+      2,
+      7
+    ],
+    "rref": [
+      2,
+      7
+    ],
+    "prev": [
+      2,
+      7
+    ],
+    "p": [
+      2,
+      3
+    ],
+    "r": [
+      2,
+      4
+    ],
+    "gp": [
+      2,
+      3
+    ],
+    "gr": [
+      2,
+      4
+    ],
+    "lead_p": [
+      2,
+      3
+    ],
+    "lead_r": [
+      2,
+      4
+    ],
+    "best": [
+      2
+    ],
+    "wq": [
+      2
+    ],
+    "wv": [
+      2
+    ],
+    "wref": [
+      2
+    ],
+    "wg": [
+      2
+    ],
+    "root": [
+      2
+    ],
+    "target_p": [
+      2,
+      3
+    ],
+    "target_r": [
+      2,
+      4
+    ],
+    "previous_p": [
+      2,
+      3
+    ],
+    "previous_r": [
+      2,
+      4
+    ]
+  },
+  "outputs": {
+    "arm_delta_rad": [
+      2,
+      7
+    ],
+    "waist_delta_rad": [
+      2
+    ]
+  },
+  "notes": [
+    "gp/gr are bounded preview guides; target_p/r are delayed current targets.",
+    "previous_p/r use the previous delayed policy target in the current measured chest frame.",
+    "Keep original reference accumulation, braking, acceleration and joint limits after inference.",
+    "Stage 2 locks chassis and torso joints 3/4.",
+    "The kernel does not read sensors, allocate support goals, enforce balance or send SDK commands.",
+    "Timestamp buffering and the existing teleop/balance adapter require remote integration testing."
+  ]
+}

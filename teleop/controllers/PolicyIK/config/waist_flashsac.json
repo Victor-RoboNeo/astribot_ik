@@ -1,0 +1,5 @@
+{
+  "checkpoint_dir": "../checkpoints/waist_flashsac_u527010",
+  "replan_interval_s": 0.3,
+  "teleop_frame": "flip_xy"
+}
